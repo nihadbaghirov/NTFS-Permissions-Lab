@@ -4,11 +4,6 @@
 **Author:** Nihad Baghirov  
 **Project:** Windows Server Administration Lab
 
-![Windows Server](https://img.shields.io/badge/Windows%20Server-2019-0078D4?style=flat-square&logo=windows&logoColor=white)
-![NTFS](https://img.shields.io/badge/File%20System-NTFS%20Permissions-4CAF50?style=flat-square)
-![ACL](https://img.shields.io/badge/Tool-Advanced%20Security%20Settings-blueviolet?style=flat-square)
-![Course](https://img.shields.io/badge/Session-24-orange?style=flat-square)
-![Level](https://img.shields.io/badge/Level-Intermediate-yellow?style=flat-square)
 
 
 ## 🎯 What This Lab Covers
@@ -251,4 +246,4 @@ Final effective access:
 ---
 
 
-This repository is for educational purposes. Feel free to fork and adapt for your own learning.
+
