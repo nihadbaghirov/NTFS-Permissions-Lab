@@ -1,6 +1,5 @@
 # NTFS File and Folder Permissions — Practical Lab
 
-> A hands-on lab guide covering NTFS Security permissions — viewing the Security tab, advanced permissions, disabling inheritance, applying a Deny Delete rule, and confirming the restriction on a client machine.
 
 **Author:** Nihad Baghirov  
 **Project:** Windows Server Administration Lab
@@ -11,15 +10,6 @@
 ![Course](https://img.shields.io/badge/Session-24-orange?style=flat-square)
 ![Level](https://img.shields.io/badge/Level-Intermediate-yellow?style=flat-square)
 
----
-
-## 📖 Overview
-
-This is **Session 24** of the Windows Server 2019 course. This practical lab configures NTFS Security permissions on the `E:\Data` folder — reviewing default inherited permissions, disabling inheritance, applying granular **Allow** permissions for `HR-Group`, adding a **Deny Delete** rule, and verifying the restriction from a client machine.
-
-> 📌 **Pre-requisite:** `E:\Data` folder exists on the server, `HR-Group` is created in ADUC and has been granted **Change** at the share level (Session 22). This session adds NTFS security-level control on top of share permissions.
-
----
 
 ## 🎯 What This Lab Covers
 
@@ -37,7 +27,7 @@ This is **Session 24** of the Windows Server 2019 course. This practical lab con
 
 Before making any changes, the Security tab shows the **default inherited NTFS permissions** on `E:\Data`:
 
-![Data Properties — Security tab showing default inherited permissions](images/01-security-tab.jpg)
+![Data Properties — Security tab showing default inherited permissions](01-security-tab.jpg)
 
 ```
 Object name: E:\Data
@@ -73,7 +63,7 @@ Folder Properties → Security → Advanced
 
 The screenshot below shows the **Block Inheritance** dialog with two options:
 
-![Block Inheritance dialog — Convert inherited permissions or Remove all](images/02-disable-inheritance.jpg)
+![Block Inheritance dialog — Convert inherited permissions or Remove all](02-disable-inheritance.jpg)
 
 ### Two Options When Disabling Inheritance
 
@@ -101,7 +91,7 @@ Current inherited entries:
 
 After disabling inheritance, configure fine-grained **Allow** permissions for `HR-Group` using the Advanced Permission Entry dialog:
 
-![Permission Entry for Data — HR-Group Allow permissions configured](images/03-allow-permissions.jpg)
+![Permission Entry for Data — HR-Group Allow permissions configured](03-allow-permissions.jpg)
 
 ### Configuration
 
@@ -138,7 +128,7 @@ Applies to:  This folder, subfolders and files
 
 To explicitly **prevent deletion**, a second **Deny** permission entry is added specifically for the delete actions:
 
-![Permission Entry for Data — HR-Group Deny Delete configured](images/04-deny-delete.jpg)
+![Permission Entry for Data — HR-Group Deny Delete configured](04-deny-delete.jpg)
 
 ### Configuration
 
@@ -174,7 +164,7 @@ HR user permission evaluation:
 
 After applying the policies, an HR user on the client machine (`DC\ahmed.abdo`) attempts to delete a file from `\\PDC22\Data`. Access is denied:
 
-![File Access Denied — permission required from DC\ahmed.abdo to delete file](images/05-access-denied.jpg)
+![File Access Denied — permission required from DC\ahmed.abdo to delete file](05-access-denied.jpg)
 
 ```
 File Access Denied
@@ -260,14 +250,5 @@ Final effective access:
 
 ---
 
-## 🔭 Next Session Preview
-
-- **NTFS Effective Access** — checking what a specific user can actually do on a folder
-- **File Server Resource Manager (FSRM)** — folder quotas and file screening in practice
-- **Shadow Copy** — enabling and restoring previous file versions
-
----
-
-## 📄 License
 
 This repository is for educational purposes. Feel free to fork and adapt for your own learning.
